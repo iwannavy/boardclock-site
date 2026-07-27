@@ -1,12 +1,135 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BoardClock — 보드게임 타이머</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BoardClock is a focused turn timer for 2–8 player board games, available in English and Korean.">
+  <meta name="theme-color" content="#173e31">
+  <title>BoardClock — Turn timer for board games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<h1>🎲 BoardClock</h1>
-<p>2~8인 보드게임을 위한 턴 타이머. 피셔·초읽기 시간 규칙, 참여형 순서 정하기 미니게임, iCloud 대진 기록.</p>
-<ul>
-<li><a href="privacy.html">개인정보 처리방침</a></li>
-<li><a href="support.html">지원</a></li>
-</ul>
-<footer>© 2026 Wonyoung Heo</footer>
-</body></html>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html" aria-label="BoardClock home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>BoardClock</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <a class="language-link" href="#korean" lang="ko">한국어</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Made for game night</p>
+        <h1 id="hero-title">Keep every turn fair.<br>Keep the game moving.</h1>
+        <p class="lede">A clear, flexible turn timer for 2–8 player board games—with timing rules that fit the way your table plays.</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6791916734">View on the App Store</a>
+          <a class="button secondary" href="support.html">Get support</a>
+        </div>
+        <p class="availability">Available in English and Korean · iPhone</p>
+      </div>
+
+      <aside class="timer-card" aria-label="BoardClock timer preview">
+        <div class="timer-topline">
+          <span>Player 1</span>
+          <span class="live-pill">YOUR TURN</span>
+        </div>
+        <p class="timer-digits">12:48</p>
+        <div class="timer-rule">
+          <span>Fischer</span>
+          <strong>+10 sec / turn</strong>
+        </div>
+        <div class="player-row" aria-hidden="true">
+          <span class="player-dot active"></span>
+          <span class="player-dot"></span>
+          <span class="player-dot"></span>
+          <span class="player-dot"></span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section shell" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="eyebrow">Everything your table needs</p>
+        <h2 id="features-title">More play. Less clock management.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <p class="feature-number" aria-hidden="true">01</p>
+          <h3>Flexible time controls</h3>
+          <p>Use simple countdowns, Fischer increments, or byoyomi periods. Built-in presets make setup quick.</p>
+        </article>
+        <article class="feature-card">
+          <p class="feature-number" aria-hidden="true">02</p>
+          <h3>A fair starting order</h3>
+          <p>Let everyone join a quick mini-game, then start with a turn order the whole table can see.</p>
+        </article>
+        <article class="feature-card">
+          <p class="feature-number" aria-hidden="true">03</p>
+          <h3>Your history stays yours</h3>
+          <p>Keep game results in your private iCloud database so they can return when you reinstall or change devices.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="language-panel">
+        <div>
+          <p class="eyebrow">Play in your language</p>
+          <h2>English and Korean, throughout the app.</h2>
+          <p>BoardClock follows your device language by default. You can also choose a language independently at any time.</p>
+        </div>
+        <ol class="steps">
+          <li><span>1</span>Open <strong>Settings</strong></li>
+          <li><span>2</span>Choose <strong>Language</strong></li>
+          <li><span>3</span>Select <strong>System, English,</strong> or <strong>한국어</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="korean" class="section shell bilingual-section" lang="ko" aria-labelledby="korean-title">
+      <div class="section-heading">
+        <p class="eyebrow">한국어 안내</p>
+        <h2 id="korean-title">게임의 흐름을 지켜주는 보드게임 턴 타이머</h2>
+        <p>BoardClock은 2~8인 보드게임을 위한 턴 타이머입니다. 기본 카운트다운부터 피셔·초읽기 시간 규칙, 참여형 순서 정하기, 대진 기록까지 한곳에서 관리할 수 있습니다.</p>
+      </div>
+      <div class="compact-grid">
+        <article>
+          <h3>다양한 시간 규칙</h3>
+          <p>게임에 맞는 기본 프리셋을 고르거나 우리 테이블만의 시간 규칙을 직접 설정하세요.</p>
+        </article>
+        <article>
+          <h3>안전한 기록 보관</h3>
+          <p>대진 기록은 본인의 기기와 iCloud 비공개 데이터베이스에만 저장됩니다.</p>
+        </article>
+        <article>
+          <h3>언어 선택</h3>
+          <p>설정 → 언어에서 시스템 설정, 한국어, English 중 하나를 선택할 수 있습니다.</p>
+        </article>
+      </div>
+      <p class="inline-links"><a href="support.html#korean">한국어 지원</a><span aria-hidden="true">·</span><a href="privacy.html#korean">개인정보 처리방침</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-wrap">
+      <p>© 2026 Wonyoung Heo</p>
+      <nav aria-label="Footer navigation">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:wyheo2023@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
